@@ -14,7 +14,7 @@ public class Main {
         int choice;
 
         do {
-            System.out.println("\n===== HOSPITAL MANAGEMENT SYSTEM =====");
+            System.out.println("\n===== ADVANCED HOSPITAL MANAGEMENT SYSTEM =====");
             System.out.println("1. Add Patient");
             System.out.println("2. View Patients");
             System.out.println("3. Add Doctor");
